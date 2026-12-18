@@ -1,3 +1,23 @@
+import Header from './components/Header.jsx'
+import Accueil from './components/Accueil.jsx'
+import ChiffresCles from './components/ChiffresCles.jsx'
+import Programme from './components/Programme.jsx'
+import ActiviteALaUne from './components/ActiviteALaUne.jsx'
+import Inscription from './components/Inscription.jsx'
+import Footer from './components/Footer.jsx'
+
 export default function App() {
-  return <h1>Journées Tech ISTILE</h1>
+  return (
+    <>
+      <Header />
+      <main>
+        <Accueil />
+        <ChiffresCles />
+        <Programme />
+        <ActiviteALaUne />
+        <Inscription />
+      </main>
+      <Footer />
+    </>
+  )
 }
